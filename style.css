@@ -1,0 +1,350 @@
+
+/* CSS RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =================================
+   2. DESIGN VARIABLES
+================================= */
+
+:root {
+    --cream: #F5EFDF;
+    --olive: #737B55;
+    --orange: #E68A36;
+    --charcoal: #34352F;
+    --paper: #FBF7EB;
+    --grid: #D8D0BC;
+}
+
+
+/* =================================
+   3. BODY
+================================= */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--cream);
+    color: var(--charcoal);
+    line-height: 1.6;
+
+    background-image:
+        linear-gradient(var(--grid) 1px, transparent 1px),
+        linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+
+    background-size: 32px 32px;
+}
+
+
+/* HEADER */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 22px 7%;
+
+    background-color: var(--olive);
+    border-bottom: 3px solid var(--charcoal);
+}
+
+
+/* LOGO */
+
+.logo {
+    color: var(--cream);
+    font-size: 28px;
+    letter-spacing: 1px;
+}
+
+
+/* NAVIGATION CONTAINER */
+
+nav {
+    display: flex;
+    gap: 28px;
+}
+
+
+/* NAVIGATION LINKS */
+
+nav a {
+    color: var(--cream);
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+
+/* NAVIGATION HOVER */
+
+nav a:hover {
+    color: var(--orange);
+}
+
+/* HERO SECTION */
+.hero {
+    max-width: 950px;
+    margin: 65px auto;
+    padding: 85px 45px 55px;
+
+    background-color: var(--paper);
+    border: 2px solid var(--charcoal);
+    border-radius: 15px;
+
+    box-shadow: 6px 6px 0px var(--olive);
+
+    text-align: center;
+    position: relative;
+}
+
+/* HERO WINDOW TITLE BAR */
+.hero::before {
+    content: "C:/VARAD/portfolio";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    padding: 12px 18px;
+
+    background-color: var(--olive);
+    color: var(--cream);
+
+    text-align: left;
+    font-family: monospace;
+    font-size: 13px;
+
+    border-bottom: 2px solid var(--charcoal);
+}
+
+/* HERO INTRO TEXT */
+.intro {
+    font-size: 16px;
+    color: var(--olive);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+/* YOUR NAME */
+.hero h1 {
+    font-size: 48px;
+    color: var(--charcoal);
+    margin-bottom: 12px;
+}
+
+/* YOUR ROLE */
+.hero h2 {
+    font-size: 25px;
+    color: var(--olive);
+    margin-bottom: 12px;
+}
+
+/* DESCRIPTION */
+.description {
+    font-size: 17px;
+    max-width: 650px;
+    margin: 0 auto 25px;
+    line-height: 1.8;
+}
+
+/* HERO BUTTON */
+.hero button {
+    background-color: var(--orange);
+    color: var(--charcoal);
+
+    padding: 12px 28px;
+    border: 2px solid var(--charcoal);
+    border-radius: 5px;
+
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+/* BUTTON HOVER */
+.hero button:hover {
+    background-color: var(--olive);
+    color: var(--cream);
+    transform: translateY(-3px);
+    box-shadow: 3px 3px 0px var(--charcoal);
+}
+
+/* COMMON SECTION STYLING */
+#about,
+#skills,
+#projects,
+#contact {
+    max-width: 950px;
+    margin: 35px auto;
+    padding: 35px;
+
+    background-color: var(--paper);
+    border: 2px solid var(--charcoal);
+    border-radius: 10px;
+
+    box-shadow: 5px 5px 0px var(--olive);
+}
+
+/* SECTION HEADINGS */
+section h2 {
+    font-size: 28px;
+    color: var(--olive);
+    margin-bottom: 18px;
+}
+
+/* SECTION PARAGRAPHS */
+section p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* SKILLS LIST */
+.skill-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* INDIVIDUAL SKILL */
+.skill-list li {
+    background-color: var(--olive);
+    color: var(--cream);
+
+    padding: 10px 20px;
+    border: 1px solid var(--charcoal);
+    border-radius: 5px;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+/* SKILL HOVER */
+.skill-list li:hover {
+    background-color: var(--orange);
+    color: var(--charcoal);
+    transform: translateY(-4px);
+}
+
+/* PROJECT GRID */
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+/* PROJECT CARD */
+.project-card {
+    background-color: var(--cream);
+    border: 2px solid var(--charcoal);
+    border-radius: 8px;
+
+    padding: 25px;
+
+    transition: 0.3s;
+}
+
+/* PROJECT CARD HOVER */
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 5px 5px 0px var(--orange);
+}
+
+/* PROJECT TITLE */
+.project-card h3 {
+    color: var(--olive);
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+/* PROJECT DESCRIPTION */
+.project-card p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* CONTACT LINKS */
+#contact a {
+    color: var(--olive);
+    font-weight: bold;
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+#contact a:hover {
+    color: var(--orange);
+    text-decoration: underline;
+}
+
+/* FOOTER */
+footer {
+    background-color: var(--olive);
+    color: var(--cream);
+
+    text-align: center;
+    padding: 22px;
+
+    border-top: 3px solid var(--charcoal);
+    margin-top: 50px;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .hero {
+        margin: 35px 15px;
+        padding: 75px 20px 40px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero h2 {
+        font-size: 20px;
+    }
+
+    .description {
+        font-size: 15px;
+    }
+
+    #about,
+    #skills,
+    #projects,
+    #contact {
+        margin: 25px 15px;
+        padding: 25px 20px;
+    }
+
+    .project-container {
+        grid-template-columns: 1fr;
+    }
+}
