@@ -2,18 +2,11 @@
 const hireButton = document.getElementById("hireBtn");
 
 // BUTTON CLICK EVENT
+const hireButton = document.getElementById("hireBtn");
+
 hireButton.addEventListener("click", function () {
-
-    const contactSection = document.getElementById("contact");
-
-    contactSection.scrollIntoView({
-        behavior: "smooth"
-    });
-
+    alert("Hello! Thanks for visiting my portfolio.");
 });
 
-
-// DYNAMIC FOOTER YEAR
 const currentYear = new Date().getFullYear();
-
 document.getElementById("year").textContent = currentYear;
