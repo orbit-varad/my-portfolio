@@ -109,8 +109,8 @@ nav a:hover {
     position: absolute;
     top: 0;
     left: 0;
+    right:0;
 
-    width: 100%;
     padding: 12px 18px;
 
     background-color: var(--olive);
@@ -121,6 +121,7 @@ nav a:hover {
     font-size: 13px;
 
     border-bottom: 2px solid var(--charcoal);
+    border-radius: 12px 12px 0 0;
 }
 
 /* HERO INTRO TEXT */
@@ -347,13 +348,4 @@ footer p {
     .project-container {
         grid-template-columns: 1fr;
     }
-}
-
-.profile-img {
-    width: 150px;
-    height: 150px;
-    object-fit: cover;
-    border-radius: 50%;
-    border: 3px solid var(--olive);
-    margin-bottom: 20px;
 }
